@@ -103,8 +103,15 @@ public class ExampleMod {
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
-            event.accept(EXAMPLE_BLOCK_ITEM);
+        if (event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
+            event.accept(ModFood.BEAR);
+            event.accept(ModFood.COOKED_BEAR);
+
+            event.accept(ModFood.FOX);
+            event.accept(ModFood.COOKED_FOX);
+
+            event.accept(HellaIngredients.SALT);
+            event.accept(HellaIngredients.PEPPER);
         }
     }
 
