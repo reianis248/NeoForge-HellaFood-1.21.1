@@ -1,0 +1,12 @@
+{
+  "itemGroup.examplemod": "Example Mod Tab",
+
+
+  "item.hellafood.raw_bear": "Raw Bear",
+  "item.hellafood.cooked_bear": "Cooked Bear",
+  "item.hellafood.raw_fox": "Raw Fox",
+  "item.hellafood.cooked_fox": "Cooked Fox",
+
+  "item.hellafood.salt": "Salt",
+  "item.hellafood.pepper": "Glass O' Pepper"
+}
